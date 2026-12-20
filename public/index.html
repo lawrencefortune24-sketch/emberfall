@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emberfall</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<section id="login" class="center">
+  <div class="card">
+    <h1>🔥 Emberfall</h1>
+    <p>Build your hold. Train your levy. Outlast the winter.</p>
+    <div id="gbtn"></div>
+    <button id="devbtn" class="hidden">Dev login (local testing)</button>
+    <p id="loginerr" class="err"></p>
+  </div>
+</section>
+
+<section id="game" class="hidden">
+  <header>
+    <b>🔥 Emberfall</b>
+    <span id="who"></span>
+    <nav>
+      <button data-tab="village" class="on">Village</button>
+      <button data-tab="army">Army</button>
+      <button data-tab="board">Rankings</button>
+      <button data-tab="admin" id="admintab" class="hidden">Admin</button>
+      <button id="logout">Log out</button>
+    </nav>
+  </header>
+  <div id="resbar"></div>
+  <p id="msg" class="err"></p>
+  <main>
+    <div id="village" class="tab"></div>
+    <div id="army" class="tab hidden"></div>
+    <div id="board" class="tab hidden"></div>
+    <div id="admin" class="tab hidden"></div>
+  </main>
+</section>
+<script src="app.js"></script>
+</body>
+</html>
